@@ -1,0 +1,27 @@
+# ServerCrown configuration
+crown:
+  custom-model-data: 1005
+  passive-particle-interval-ticks: 10
+  shout:
+    cooldown-seconds: 45
+    radius: 6.0
+    knockback: 1.5
+    weakness-seconds: 4
+    absorption-seconds: 10
+    regeneration-seconds: 4
+  midas:
+    nugget-drop-chance: 0.25
+messages:
+  prefix: "<gold>[ServerCrown]</gold> "
+  given: "<green>Корона Правителя выдана игроку <white>%player%</white>.</green>"
+  already-exists: "<red>Корона уже существует. Вторую выдать нельзя.</red>"
+  not-found: "<red>Игрок не найден или не в сети.</red>"
+  reset: "<yellow>Корона удалена. Слот уникального предмета освобождён.</yellow>"
+  no-crown: "<gray>Корона сейчас не существует.</gray>"
+  info: "<gold>Владелец короны: <white>%owner%</white>. Статус: %status%.</gold>"
+  quit-drop: "<gold>Корона выпала при выходе владельца: <white>%world% %x% %y% %z%</white>.</gold>"
+  death-drop: "<gold>Корона выпала после смерти владельца: <white>%world% %x% %y% %z%</white>.</gold>"
+  void-return: "<gold>Корона вернулась на спавн из пустоты.</gold>"
+  shout-ready: "<green>Крик Правителя готов!</green>"
+  shout-cooldown: "<red>Крик Правителя перезаряжается: <white>%time%</white> сек.</red>"
+  shout-used: "<gold>Крик Правителя!</gold>"

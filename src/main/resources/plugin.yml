@@ -1,0 +1,14 @@
+name: ServerCrown
+version: 1.0.0
+main: com.servercrown.ServerCrownPlugin
+api-version: '1.21.11'
+authors: [ServerCrown]
+description: Единственная Корона Правителя на сервере.
+commands:
+  crown:
+    description: Управление Короной Правителя
+    usage: /crown <give|reset|info|reload>
+permissions:
+  crown.admin:
+    description: Управление Королевской короной
+    default: op
